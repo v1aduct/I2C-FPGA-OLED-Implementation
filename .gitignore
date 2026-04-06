@@ -1,0 +1,6 @@
+impl/
+*.bit
+*.fs
+*.log
+*.jou
+*.txt
